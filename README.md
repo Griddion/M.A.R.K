@@ -1,2 +1,2 @@
-# M.A.R.K
-A budget focused search and rescue quadruped robot
+# M.A.R.K (Miniature Autonomous Rescue K-9)
+A budget focused quadruped robot designed for search and rescue
