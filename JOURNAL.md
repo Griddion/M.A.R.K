@@ -49,6 +49,7 @@ I started designing a new version of the leg that is more mechanically stable th
 I created a cardboard prototype of how I think the new leg design would look like
 This only took a few minutes to make and it means I have a physical reference for when I desing it in CAD
 ![](https://fabricate.hackclub-assets.com/8d4f352f10d1dd562163522cdb732efeecb8df60497130146ae4ced740a621e2/video-mp4/cardboard%20prototype%20demo%20video.mp4)
+
 ![](https://fabricate.hackclub-assets.com/efe7dee25c12d6bc5de9e6c7cad91f29f900a8b72d5f1bac1ffa4c3c351f1458/image-jpeg/cardboard%20prototype.jpg)
 
 
