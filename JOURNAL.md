@@ -109,7 +109,7 @@ I am going to build the quadruped out of this leg rather than the old one
 After finishing v2 of the leg design, I then created and assembly and this was perhaps the most enjoyable part of the deisgn process as seeing everthing coming together was amazing
 Although there were times when I used the wrong mates and created something weird, it didn't take me too long to fix the little mistakes
 The assembly didn't take nearly as long as I thought it would, at least when compared to the time it took me to design it
-The finished assembly looks just as good as I hoped it would, if not even better which was a win for me as I put a lot of effor making it look good
+The finished assembly looks just as good as I hoped it would, if not even better which was a win for me as I put a lot of effort into making it look good
 ![](https://fabricate.hackclub-assets.com/8b00da80e29dce1d0c00624ed0ec48b9562346301005838fc88ef6f5cd64d073/image-png/isometric%20view.png)
 ![](https://fabricate.hackclub-assets.com/e698301b3ff9bbc6259b1e7bf2a746e3ab36b6a6744eab3ef3059d93b5bbc545/image-png/right%20view.png)
 
