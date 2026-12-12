@@ -3,7 +3,7 @@ title: "M.A.R.K(Miniature Autonomous Rescue K-9)"
 github: "https://github.com/Griddion/M.A.R.K"
 description: "A small custom built quadruped robot designed for search and rescue but with a regular consumer budget in mind, aimed at somewhat replicating real-world industrial search and rescue robots\nIt will be designed in CAD - Onshape, 3D printed and will have a custom PCB for the electronics"
 created_at: "2026-12-03"
-total_time: "64h 30m"
+total_time: "68h 30m"
 ---
 
 # December 3, 2026: Designed the first version of the leg
@@ -136,10 +136,10 @@ It's also how it is in the leg assembly
 After designing the servo bracket, I started designing the body of the robot
 This is one of the hardest parts of the design phase and definitely the longest stage
 I had so many problems when designing it like where the 3rd servo is going to sit, the sensors and some other stuff but after perserverance, I was able to design the body of the robot, including a detachable battery holder, cover plates and a carry handle
-![](https://fabricate.hackclub-assets.com/f9ef124981a047c8e9e6928cf2b2c5edaab5c45a2fbdd7cecb15f5468680b42e/image-png/battery%20holder.png)
-![](https://fabricate.hackclub-assets.com/6c4936143d7796e86f92d8b263283e98a341bf7d4561658fcdd4313cb284a041/image-png/body.png)
-![](https://fabricate.hackclub-assets.com/108f21f616f6bbf22a74dc385dbf831615d477bb5ddac54bf958437e908dc0b2/image-png/cover%20plate.png)
-![](https://fabricate.hackclub-assets.com/f3e2b61f29a4085463026c3a483b511fdc129a850ff64562aaac53f44a6a853f/image-png/handle.png)
+![](https://fabricate.hackclub-assets.com/f9ef124981a047c8e9e6928cf2b2c5edaab5c45a2fbdd7cecb15f5468680b42e/image-png/battery%20holder.png)BATTERY HOLDER
+![](https://fabricate.hackclub-assets.com/6c4936143d7796e86f92d8b263283e98a341bf7d4561658fcdd4313cb284a041/image-png/body.png)MAIN BODY
+![](https://fabricate.hackclub-assets.com/108f21f616f6bbf22a74dc385dbf831615d477bb5ddac54bf958437e908dc0b2/image-png/cover%20plate.png)COVER PLATE
+![](https://fabricate.hackclub-assets.com/f3e2b61f29a4085463026c3a483b511fdc129a850ff64562aaac53f44a6a853f/image-png/handle.png)CARRY HANDLE
 
 Since the body is quite large, I made a couple splits so they can be printed separately and also made sure the sides were detachable so I can actually mount the 3rd servo 
 This was another stage I had problems with because I then also had to think about how the servo cable would fit as well
@@ -159,3 +159,19 @@ Link to body design:
 https://cad.onshape.com/documents/50ea45c7714516b47f923bd3/w/b9c340407827d46af0240a50/e/f6377eeff43545c2bda2fcd0
 
 **Total time spent: 3h**
+
+# December 12, 2026: Started designing the PCB
+<!-- fabricate:entry 6054 -->
+
+I started designing the PCB of the quadruped in KiCad
+This took me some time as getting used to KiCad was a bit of a process but wasn't too bad as I watched a getting started with KiCad tutorial
+I started by creating my own symbols and footprints for the ESP32, PCA9685, MP1584EN buck converter and the XT60PB-M conncector which took me some time to do
+
+Macthing the symbol pins to the footprint wasn't too bad and was quite straightforward but creating the pins in the symbol editor wasn;t very straightforaward as I had to decide what pin types to set them to so I avoid errors in the ERC
+
+![](https://fabricate.hackclub-assets.com/aa3878e4922366ee6695b14e8a5796b3bc5edcbd8135f8ac4ecd3d6e400d96e0/image-png/ESP32.png)PILOT ESP32 (38-PIN DEVKIT)
+![](https://fabricate.hackclub-assets.com/07210f24906dcc507898fee0a16cf813996943de25d74d6a662f97ed97fd4b14/image-png/MP1584EN.png)MP1584EN BUCK CONVERTER
+![](https://fabricate.hackclub-assets.com/378d3932761d80ba962e15ba16f0e45b0ced96f8ad204f3fcc7dae27d95d718a/image-png/PCA9685.png)PCA9685 PWM SERVO DRIVER BOARD
+![](https://fabricate.hackclub-assets.com/e2ae808a4bcaf978dd95c937ea67930475165a05bc42c64e69821ab479d43ca1/image-png/XT60PB-M.png)XT60PB-M CONNECTOR
+
+**Total time spent: 4h**
