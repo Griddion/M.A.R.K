@@ -3,7 +3,7 @@ title: "M.A.R.K(Miniature Autonomous Rescue K-9)"
 github: "https://github.com/Griddion/M.A.R.K"
 description: "A small custom built quadruped robot designed for search and rescue but with a regular consumer budget in mind, aimed at somewhat replicating real-world industrial search and rescue robots\nIt will be designed in CAD - Onshape, 3D printed and will have a custom PCB for the electronics"
 created_at: "2026-12-03"
-total_time: "74h 30m"
+total_time: "75h"
 ---
 
 # December 3, 2026: Designed the first version of the leg
@@ -171,7 +171,7 @@ Macthing the symbol pins to the footprint wasn't too bad and was quite straightf
 Since I already have a PCA9685, instead of having the footprint be like a shield I can plug it into like I am doing with the ESP32, I'll use wires to connect it to the board
 This means I don't have to find dimensions and the one I have is already soldered which means the shield type design won't work anyway
 
-![](https://fabricate.hackclub-assets.com/aa3878e4922366ee6695b14e8a5796b3bc5edcbd8135f8ac4ecd3d6e400d96e0/image-png/ESP32.png)
+![](https://fabricate.hackclub-assets.com/f4e55d775175ef6dc4ba3467fade903b5e7dce93fa84a66f398959a986f88e31/image-png/pilot%20ESP32.png)
 ![](https://fabricate.hackclub-assets.com/a2fa087988c45486c7b448d832ca59acb57fca1aca44d30fddc19a98184c904b/image-png/pilot%20ESP32.png)PILOT ESP32 (38-PIN DEVKIT)
 ![](https://fabricate.hackclub-assets.com/b0469134ff386eddbbf72a6c758423ad9d6e63466d098a5cc2df06dc63ad1b9c/image-png/gateway%20ESP32.png)
 ![](https://fabricate.hackclub-assets.com/52ff12172d4cb56c411429732546561b94560e10ee21db55a654cc3c0da5277d/image-png/gateway%20ESP32.png)GATEWAY ESP32 (ESP32-S3 N16R8)
@@ -202,6 +202,6 @@ I chose this design so I don't overload one ESP32 with everything and also the E
 
 ![](https://fabricate.hackclub-assets.com/b255a29ff37db56de96282a7da293fd980f261c6a406db2621325914c7cdbd7e/image-png/servo%20wiring.png)SERVO WIRING
 
-![](https://fabricate.hackclub-assets.com/4613f717e8242e3e3f370fbf0f19889b0262af86ec9828b87466f30ee4516350/image-png/pilot%20esp%20%2B%20pca9685%20wiring.png)PILOT ESP32 AND PCA9685 WIRING
+![](https://fabricate.hackclub-assets.com/8e1a8b0f8e27c5ba1ff82e33e8d1491630d04bb1525353cfaf28d7fe63233e78/image-png/pilot%20ESP32%20%2B%20PCA9685%20wiring.png)PILOT ESP32 AND PCA9685 WIRING
 
-**Total time spent: 2h**
+**Total time spent: 2h 30m**
