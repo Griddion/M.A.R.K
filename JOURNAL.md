@@ -3,7 +3,7 @@ title: "M.A.R.K(Miniature Autonomous Rescue K-9)"
 github: "https://github.com/Griddion/M.A.R.K"
 description: "A small custom built quadruped robot designed for search and rescue but with a regular consumer budget in mind, aimed at somewhat replicating real-world industrial search and rescue robots\nIt will be designed in CAD - Onshape, 3D printed and will have a custom PCB for the electronics"
 created_at: "2026-12-03"
-total_time: "68h 30m"
+total_time: "74h 30m"
 ---
 
 # December 3, 2026: Designed the first version of the leg
@@ -163,15 +163,45 @@ https://cad.onshape.com/documents/50ea45c7714516b47f923bd3/w/b9c340407827d46af02
 # December 12, 2026: Started designing the PCB
 <!-- fabricate:entry 6054 -->
 
-I started designing the PCB of the quadruped in KiCad
-This took me some time as getting used to KiCad was a bit of a process but wasn't too bad as I watched a getting started with KiCad tutorial
-I started by creating my own symbols and footprints for the ESP32, PCA9685, MP1584EN buck converter and the XT60PB-M conncector which took me some time to do
+I started designing the PCB of the quadruped in KiCad I watched a tutorial to get me started on KiCad which proved to be very helpful in learning the basics and helping me understand the PCB design process
+I started by creating my own symbols and footprints for the ESP32, PCA9685, MP1584EN buck converter and the XT60PB-M conncector which took me some time to do as I had to find datasheets and dimensions
 
-Macthing the symbol pins to the footprint wasn't too bad and was quite straightforward but creating the pins in the symbol editor wasn;t very straightforaward as I had to decide what pin types to set them to so I avoid errors in the ERC
+Macthing the symbol pins to the footprint wasn't too bad and was quite straightforward but creating the pins in the symbol editor wasn't very straightforaward as I had to decide what pin types to set them to so I avoid errors in the ERC
 
-![](https://fabricate.hackclub-assets.com/aa3878e4922366ee6695b14e8a5796b3bc5edcbd8135f8ac4ecd3d6e400d96e0/image-png/ESP32.png)PILOT ESP32 (38-PIN DEVKIT)
-![](https://fabricate.hackclub-assets.com/07210f24906dcc507898fee0a16cf813996943de25d74d6a662f97ed97fd4b14/image-png/MP1584EN.png)MP1584EN BUCK CONVERTER
-![](https://fabricate.hackclub-assets.com/378d3932761d80ba962e15ba16f0e45b0ced96f8ad204f3fcc7dae27d95d718a/image-png/PCA9685.png)PCA9685 PWM SERVO DRIVER BOARD
-![](https://fabricate.hackclub-assets.com/e2ae808a4bcaf978dd95c937ea67930475165a05bc42c64e69821ab479d43ca1/image-png/XT60PB-M.png)XT60PB-M CONNECTOR
+Since I already have a PCA9685, instead of having the footprint be like a shield I can plug it into like I am doing with the ESP32, I'll use wires to connect it to the board
+This means I don't have to find dimensions and the one I have is already soldered which means the shield type design won't work anyway
 
-**Total time spent: 4h**
+![](https://fabricate.hackclub-assets.com/aa3878e4922366ee6695b14e8a5796b3bc5edcbd8135f8ac4ecd3d6e400d96e0/image-png/ESP32.png)
+![](https://fabricate.hackclub-assets.com/a2fa087988c45486c7b448d832ca59acb57fca1aca44d30fddc19a98184c904b/image-png/pilot%20ESP32.png)PILOT ESP32 (38-PIN DEVKIT)
+![](https://fabricate.hackclub-assets.com/b0469134ff386eddbbf72a6c758423ad9d6e63466d098a5cc2df06dc63ad1b9c/image-png/gateway%20ESP32.png)
+![](https://fabricate.hackclub-assets.com/52ff12172d4cb56c411429732546561b94560e10ee21db55a654cc3c0da5277d/image-png/gateway%20ESP32.png)GATEWAY ESP32 (ESP32-S3 N16R8)
+![](https://fabricate.hackclub-assets.com/c677332b3dd54291745dc99fad7652c405bad252a3a606e6bd260c797d162138/image-png/MP1584EN.png)
+![](https://fabricate.hackclub-assets.com/fd20d3bd491d41d7ae44ed4183a1d87b735b16c13b231f60d76d4a4916582834/image-png/MP1584EN.png)MP1584EN BUCK CONVERTER
+![](https://fabricate.hackclub-assets.com/378d3932761d80ba962e15ba16f0e45b0ced96f8ad204f3fcc7dae27d95d718a/image-png/PCA9685.png)
+![](https://fabricate.hackclub-assets.com/888b11e64b5545f814ccb9df0ffbf4a09e6e4d6aadc9523dda9647d1b9345ad7/image-png/PCA9685.png)PCA9685 PWM SERVO DRIVER BOARD
+![](https://fabricate.hackclub-assets.com/e2ae808a4bcaf978dd95c937ea67930475165a05bc42c64e69821ab479d43ca1/image-png/XT60PB-M.png)
+![](https://fabricate.hackclub-assets.com/4de15cc8147a93deadf4e72a4af249ea4bed90291b85d5d0cd466994827b994e/image-png/XT60PB-M.png)XT60PB-M CONNECTOR
+
+Getting started with KiCad tutorial video that helped me:
+https://www.youtube.com/playlist?list=PLEBQazB0HUyQ5YJSdCBb79orXaR3Uk5vm
+
+**Total time spent: 8h**
+
+# December 12, 2026 (entry 2): Started with the schematic diagram
+<!-- fabricate:entry 6062 -->
+
+After creating the necessary starting symbols and footprints, I started the schematic diagram
+I've only wired the servos, PCA9685 and one of the ESP32s
+This ESP32 is the 'pilot' ESP32 which would be the one managing the servos and doing everything related to moving the quadruped, it will be use the PCA9685 for PWM which is where all the servos are going to be connected to
+The second ESP32 is the 'gateway' ESP32
+This is going to be an ESP32-S3 N16R8
+It's going to be in charge of reading and processing servo data, hosting the web server which is going to display servo information
+I chose this design so I don't overload one ESP32 with everything and also the ESP32-S3 is more powerful but doesn't have Bluetooth Classic, only BLE, which won't work because I want to use a PS4 controller with it and that only works with Bluetooth Classic
+
+![](https://fabricate.hackclub-assets.com/584e76025ca65de6924cac6cf45f0691046dc5238e22f524f1eaae75b7327a26/image-png/power%20section.png)POWER SECTION 
+
+![](https://fabricate.hackclub-assets.com/b255a29ff37db56de96282a7da293fd980f261c6a406db2621325914c7cdbd7e/image-png/servo%20wiring.png)SERVO WIRING
+
+![](https://fabricate.hackclub-assets.com/4613f717e8242e3e3f370fbf0f19889b0262af86ec9828b87466f30ee4516350/image-png/pilot%20esp%20%2B%20pca9685%20wiring.png)PILOT ESP32 AND PCA9685 WIRING
+
+**Total time spent: 2h**
