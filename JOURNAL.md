@@ -3,7 +3,7 @@ title: "M.A.R.K(Miniature Autonomous Rescue K-9)"
 github: "https://github.com/Griddion/M.A.R.K"
 description: "A small custom built quadruped robot designed for search and rescue but with a regular consumer budget in mind, aimed at somewhat replicating real-world industrial search and rescue robots\nIt will be designed in CAD - Onshape, 3D printed and will have a custom PCB for the electronics"
 created_at: "2026-12-03"
-total_time: "75h"
+total_time: "68h"
 ---
 
 # December 3, 2026: Designed the first version of the leg
@@ -11,11 +11,15 @@ total_time: "75h"
 
 This is where I got started with the project in early november
 I used onshape to design the first version of the leg based on research and some ideas I looked at and think woud work wekk
-
 It took me a while to land on the design but when I did, I got started by designing the servo motor using reference online which wasn't very straightforward but I got there in the end
+
+I chose to use a 25kg servo for this project as it's a very good price to performance servo 
+Because there were so many slight manufacturer variations, there were quite a lot of slightly different datasheets but the most recurring one is the one I used to base of the design
+I also found a GrabCAD model that matches the dimensions and I used it as a reference when I was designing it in Onshape
 ![](https://fabricate.hackclub-assets.com/f4cb64e5bc6d147185acbae7d9936f40985a03425844ec534c11e4880b7daa67/image-png/servo.png)
 
-The servo is a 25kg servo which is what I'm going to be using to build the quadruped
+GrabCAD link:
+https://grabcad.com/library/dsservo-ds3225mg-metal-gear-25kg-4-8-6-5v-servo-1
 
 **Total time spent: 1h 30m**
 
@@ -25,23 +29,19 @@ The servo is a 25kg servo which is what I'm going to be using to build the quadr
 After designing the servo, I started designing the actual leg parts of the quadruped - the femur (thigh) and the tibia (lower leg)
 I designed model servo horns - standard metal one and a rounded metal one - as those are what I'm going to be using
 I also designed a model 623zz bearing which was really easy to do since it's just cylinders
-
 Designing the leg parts was a bit hard to do and took me the longest as choosing the lengths was a crucial decision to make as it was affected by the torque of the servo I'm choosing - 25kg
 I ended up designing it to be 12.5cm for both the femur and tibia
-
-![](https://fabricate.hackclub-assets.com/388a93b636d1f1a42b9d1ff3b010fca62ee09a05c5a99b6070a277aaf08ec80b/image-png/accessories.png)
-
-
+I feel like this should provide enough torque for the robot 
+![](https://fabricate.hackclub-assets.com/388a93b636d1f1a42b9d1ff3b010fca62ee09a05c5a99b6070a277aaf08ec80b/image-png/accessories.png)SERVO HORNS, SERVO HORN EXTENSION AND 623ZZ BEARING
 The blue piece is a servo horn attachment I desinged which just extends the length from 24mm to 32mm to increase the length of the parallelogram's short side
 The parallelogram in question is the mechanism behind the design as a parallelogram will be formed from  the linkages
-This would be seen better when the leg is assembled which is the next stage
+To see this visually, I did a basic drawing of what the linkage looks like
 
-![](https://fabricate.hackclub-assets.com/a33e2d9a58dd5ab872a306e1dc0fcd2fb2d0a3d4623570619195038d31941a32/image-png/thigh.png)
-![](https://fabricate.hackclub-assets.com/187229738d3c0cab26cd7f8767e93ff75e85d37e3e1134b2878890f62d05f9b4/image-png/calf.png)
-
+![](https://fabricate.hackclub-assets.com/a33e2d9a58dd5ab872a306e1dc0fcd2fb2d0a3d4623570619195038d31941a32/image-png/thigh.png)THIGH
+![](https://fabricate.hackclub-assets.com/187229738d3c0cab26cd7f8767e93ff75e85d37e3e1134b2878890f62d05f9b4/image-png/calf.png)CALF
 The grey piece is the push rod which makes up the other long side of the parallelogram
 
-**Total time spent: 10h**
+**Total time spent: 5h 12m**
 
 # December 4, 2026: Leg v1 assembled and updated
 <!-- fabricate:entry 4680 -->
@@ -50,7 +50,7 @@ After designing the leg parts, I created an assembly of the leg in onshape
 After a bit more research, I decided to change the length of the femur from 12.5cm to 10cm because it means that the torque output is a bit higher and the robot would be able to hold a bit more weight
 Although this means that the quadruped would be a bit ligheter and have a higher power to size ratio, its going to end up being quite small which I don't mind too much
 
-The tibia's length remained the same at 12.5cm
+The tibia's length remained the same at 12.5cm as it makes the design look much proportional
 
 ![](https://fabricate.hackclub-assets.com/3993039655d1a129524c48e4936d953e548cc431d12e76276de64bfe3fbd0d75/image-png/isometric%20view.png)
 ![](https://fabricate.hackclub-assets.com/d95305f05d5f17a84a119802c8fc69ded5473041b67ba5da3c826b5231757c70/image-png/right%20view.png)
@@ -58,7 +58,7 @@ The tibia's length remained the same at 12.5cm
 Link to completed leg design v1:
 https://cad.onshape.com/documents/7825eb21a8a0a5fd88e10e57/w/fb48005fedc6c256cbf3021e/e/49717b99723b5f9d5739f44f
 
-**Total time spent: 7h**
+**Total time spent: 3h 6m**
 
 # December 5, 2026: Leg design v2
 <!-- fabricate:entry 4760 -->
@@ -78,14 +78,15 @@ I also mirrored it so I don't have to redesign it again when I assemble the othe
 The small grey piece is a 16mm M3 threaded rod and the long grey piece is an 85mm M3 push rod
 They will be used as part of the linkage mechanism and they screw into the M3 rod end bearing which is the small black piece next to the the driver piece
 
-**Total time spent: 7h**
+**Total time spent: 4h 42m**
 
 # December 5, 2026 (entry 2): Continued designing v2 of the leg
 <!-- fabricate:entry 4761 -->
 
-After the painstakingly long process of designing the linkage driver piece, I continued desiging the second version of the leg 
+After the designing the linkage driver piece, I continued desiging the second version of the leg 
 This was where I designed the femur, tibia and the foot
 This new design was also much more complex to design as I designed the tibia to be much more organic like, as in not just a simple sketch and extrude, there were a few curves which required a couple of plane sketches that required careful thought to carry out and make it look good
+I designed them to be 8mm thick which is a good thickness in my opinion for this
 It also took even longer than I thought because of the tibia design I chose to use
 Compared to design v1, I designed a detachable foot which has a screw mechanism to attach to the tibia because I hope to print it in TPU for grip and it also allows me to iterate between designs if needed
 ![](https://fabricate.hackclub-assets.com/0eddfa7f6d394ca82f4e377352b3f188644b4c3e2a632eb93ab1219b0662cb7e/image-png/femur%2C%20tibia%20and%20foot.png)
@@ -93,12 +94,12 @@ Compared to design v1, I designed a detachable foot which has a screw mechanism 
 I really love this design as it looks so much cooler than my original one and is also going to look much more aesthetically pleasing which is what I was going for
 I am going to build the quadruped out of this leg rather than the old one
 
-**Total time spent: 9h 30m**
+**Total time spent: 6h 42m**
 
 # December 5, 2026 (entry 3): Assembled leg design v2
 <!-- fabricate:entry 4762 -->
 
-After finishing v2 of the leg design, I then created and assembly and this was perhaps the most enjoyable part of the deisgn process as seeing everthing coming together was amazing
+After finishing v2 of the leg design, I then created an assembly and this was perhaps the most enjoyable part of the deisgn process as seeing everthing coming together was amazing
 Although there were times when I used the wrong mates and created something weird, it didn't take me too long to fix the little mistakes
 The assembly didn't take nearly as long as I thought it would, at least when compared to the time it took me to design it
 The finished assembly looks just as good as I hoped it would, if not even better which was a win for me as I put a lot of effort into making it look good
@@ -117,18 +118,22 @@ https://cad.onshape.com/documents/7d3e2932bf1dfa082b882d88/w/7f1301a09b71244b5e8
 <!-- fabricate:entry 4913 -->
 
 After completing the assembly of the leg, I started designing the body of the robot
-This step begun with me creating a servo bracket to house the sevos required to move the leg at the hip
+This step begun with me creating a servo bracket to house the servos required to move the leg at the hip
 This took me some time because it required careful thought on how the servos are going to line up for example or how I'm going to mount it to the third servo for the third degree of freedom
-I also designed grooves that go over the servo cable 
+I also designed grooves that go over the servo cable to allow efficient cable routing
+This require me to think about how I think it would mount on the body when I design it
 I made 2 versions that have alternating cable grooves positioning because of how the servos are mounted differently 
 I then mirrored it for the 2 legs on the other side
+Since this piece pivots, I also added a slot at the opposite side of where the 3rd servo mounts (hip servo)
+This slot is going to contain a bearing - 623zz bearing
+It has to be properly aligned with the output shaft of the servo opposite it so nothing breaks and this was quite easy to do
 
 ![](https://fabricate.hackclub-assets.com/8eb103171a94007bc295a1f6d758b4ec16a5bd917939dd38568287739060ccbb/image-png/servo%20brackets.png)
 
 I designed it so the servos sit horizontally on top of each other, making mounting easy and also saves space
 It's also how it is in the leg assembly
 
-**Total time spent: 5h**
+**Total time spent: 4h 48m**
 
 # December 11, 2026: Designed the body
 <!-- fabricate:entry 5954 -->
@@ -136,20 +141,25 @@ It's also how it is in the leg assembly
 After designing the servo bracket, I started designing the body of the robot
 This is one of the hardest parts of the design phase and definitely the longest stage
 I had so many problems when designing it like where the 3rd servo is going to sit, the sensors and some other stuff but after perserverance, I was able to design the body of the robot, including a detachable battery holder, cover plates and a carry handle
+I had to also estimate the dimensions of the PCB so I created 
 ![](https://fabricate.hackclub-assets.com/f9ef124981a047c8e9e6928cf2b2c5edaab5c45a2fbdd7cecb15f5468680b42e/image-png/battery%20holder.png)BATTERY HOLDER
 ![](https://fabricate.hackclub-assets.com/6c4936143d7796e86f92d8b263283e98a341bf7d4561658fcdd4313cb284a041/image-png/body.png)MAIN BODY
 ![](https://fabricate.hackclub-assets.com/108f21f616f6bbf22a74dc385dbf831615d477bb5ddac54bf958437e908dc0b2/image-png/cover%20plate.png)COVER PLATE
 ![](https://fabricate.hackclub-assets.com/f3e2b61f29a4085463026c3a483b511fdc129a850ff64562aaac53f44a6a853f/image-png/handle.png)CARRY HANDLE
-
+I designed everything simultaneously hence why this was a very long session 
 Since the body is quite large, I made a couple splits so they can be printed separately and also made sure the sides were detachable so I can actually mount the 3rd servo 
 This was another stage I had problems with because I then also had to think about how the servo cable would fit as well
+And since I didn't design the servo to have cables, I had to think really hard abput the rough positioning of the servo cable and also how I'm going to route it into the body
+I created some cuts in some parts for this to be possible and I just have to hope it's right
 
-**Total time spent: 20h**
+**Total time spent: 17h 48m**
 
 # December 11, 2026 (entry 2): Assembled the entire robot design
 <!-- fabricate:entry 5955 -->
 
 After the designing the, I assembled the entire robot by importing the leg assemblies and then mounting everything where they need to go
+I had to make new versions of the leg design before I could import it into the assembly which means if I import it and made a cahnge in the leg design, I'm going to have to make a new version for the change
+This started to become frustrating because if I only updated a small feature in the leg design, I'm going to have to create a new version for it
 ![](https://fabricate.hackclub-assets.com/7e390017f3104b8dfe55957b00011d190f6f9967e00c0e543b9ab31b3389f523/image-png/fully%20assembled%20body.png)
 The fully assembled robot looks really good in my opinion but it looks a bit wide which isn't too bad of a problem 
 
@@ -158,23 +168,21 @@ Next thing left for me to do is design the PCB
 Link to body design:
 https://cad.onshape.com/documents/50ea45c7714516b47f923bd3/w/b9c340407827d46af0240a50/e/f6377eeff43545c2bda2fcd0
 
-**Total time spent: 3h**
+**Total time spent: 2h 12m**
 
 # December 12, 2026: Started designing the PCB
 <!-- fabricate:entry 6054 -->
 
-I started designing the PCB of the quadruped in KiCad I watched a tutorial to get me started on KiCad which proved to be very helpful in learning the basics and helping me understand the PCB design process
+I started designing the PCB of the quadruped in KiCad
+I watched a tutorial to get me started on KiCad which proved to be very helpful in learning the basics and helping me understand the PCB design process
 I started by creating my own symbols and footprints for the ESP32, PCA9685, MP1584EN buck converter and the XT60PB-M conncector which took me some time to do as I had to find datasheets and dimensions
-
-Macthing the symbol pins to the footprint wasn't too bad and was quite straightforward but creating the pins in the symbol editor wasn't very straightforaward as I had to decide what pin types to set them to so I avoid errors in the ERC
-
+I know this is a strange way to begin designing a PCB but I find it easier because I know I have everything sorted and designing the schematic diagram can be streamlined
+Macthing the symbol pins to the footprint wasn't too bad and was quite straightforward but creating the pins in the symbol editor wasn't very straightforaward as I had to decide what pin types to set them to so I avoid future errors in the ERC
 Since I already have a PCA9685, instead of having the footprint be like a shield I can plug it into like I am doing with the ESP32, I'll use wires to connect it to the board
 This means I don't have to find dimensions and the one I have is already soldered which means the shield type design won't work anyway
 
 ![](https://fabricate.hackclub-assets.com/f4e55d775175ef6dc4ba3467fade903b5e7dce93fa84a66f398959a986f88e31/image-png/pilot%20ESP32.png)
-![](https://fabricate.hackclub-assets.com/a2fa087988c45486c7b448d832ca59acb57fca1aca44d30fddc19a98184c904b/image-png/pilot%20ESP32.png)PILOT ESP32 (38-PIN DEVKIT)
-![](https://fabricate.hackclub-assets.com/b0469134ff386eddbbf72a6c758423ad9d6e63466d098a5cc2df06dc63ad1b9c/image-png/gateway%20ESP32.png)
-![](https://fabricate.hackclub-assets.com/52ff12172d4cb56c411429732546561b94560e10ee21db55a654cc3c0da5277d/image-png/gateway%20ESP32.png)GATEWAY ESP32 (ESP32-S3 N16R8)
+![](https://fabricate.hackclub-assets.com/a2fa087988c45486c7b448d832ca59acb57fca1aca44d30fddc19a98184c904b/image-png/pilot%20ESP32.png)ESP32 (38-PIN DEVKIT)
 ![](https://fabricate.hackclub-assets.com/c677332b3dd54291745dc99fad7652c405bad252a3a606e6bd260c797d162138/image-png/MP1584EN.png)
 ![](https://fabricate.hackclub-assets.com/fd20d3bd491d41d7ae44ed4183a1d87b735b16c13b231f60d76d4a4916582834/image-png/MP1584EN.png)MP1584EN BUCK CONVERTER
 ![](https://fabricate.hackclub-assets.com/378d3932761d80ba962e15ba16f0e45b0ced96f8ad204f3fcc7dae27d95d718a/image-png/PCA9685.png)
@@ -185,23 +193,92 @@ This means I don't have to find dimensions and the one I have is already soldere
 Getting started with KiCad tutorial video that helped me:
 https://www.youtube.com/playlist?list=PLEBQazB0HUyQ5YJSdCBb79orXaR3Uk5vm
 
-**Total time spent: 8h**
+**Total time spent: 5h 24m**
 
 # December 12, 2026 (entry 2): Started with the schematic diagram
 <!-- fabricate:entry 6062 -->
 
 After creating the necessary starting symbols and footprints, I started the schematic diagram
-I've only wired the servos, PCA9685 and one of the ESP32s
-This ESP32 is the 'pilot' ESP32 which would be the one managing the servos and doing everything related to moving the quadruped, it will be use the PCA9685 for PWM which is where all the servos are going to be connected to
-The second ESP32 is the 'gateway' ESP32
-This is going to be an ESP32-S3 N16R8
-It's going to be in charge of reading and processing servo data, hosting the web server which is going to display servo information
-I chose this design so I don't overload one ESP32 with everything and also the ESP32-S3 is more powerful but doesn't have Bluetooth Classic, only BLE, which won't work because I want to use a PS4 controller with it and that only works with Bluetooth Classic
-
+To get started, I only wired the servos, PCA9685 and the ESP32
+The ESP32 will be accompanied by the PCA9685
+The PCA9685 PWM servo driver is going to be the one generating the PWM signals for the servos so the ESP32 doesn't have to
+It also makes wiring a bit cleaner and can control up to 16 servos
+The ESP32 I plan on using is a regular Devkit ESP32, I was thinking of using a more powerful one like the ESP32-S3 N16R8 but it uses BLE and not Bluetooth classic which I need because I'm planning on using a PS4 controller to control the robot and it doesn't work on BLE
 ![](https://fabricate.hackclub-assets.com/584e76025ca65de6924cac6cf45f0691046dc5238e22f524f1eaae75b7327a26/image-png/power%20section.png)POWER SECTION 
-
 ![](https://fabricate.hackclub-assets.com/b255a29ff37db56de96282a7da293fd980f261c6a406db2621325914c7cdbd7e/image-png/servo%20wiring.png)SERVO WIRING
+![](https://fabricate.hackclub-assets.com/d6bbe38979d0928b6ea670c3f8f1019632c077982df9cb09052ecadbe1f35d16/image-png/ESP32%20wiring.png)ESP32 WIRING
+![](https://fabricate.hackclub-assets.com/821ad55ef5e5ccae112d3d4d606960b379dfd0d6d32f1be3261c555b107e0be4/image-png/PCA9685%20wiring.png)PCA9685 WIRING
 
-![](https://fabricate.hackclub-assets.com/8e1a8b0f8e27c5ba1ff82e33e8d1491630d04bb1525353cfaf28d7fe63233e78/image-png/pilot%20ESP32%20%2B%20PCA9685%20wiring.png)PILOT ESP32 AND PCA9685 WIRING
+**Total time spent: 2h 18m**
 
-**Total time spent: 2h 30m**
+# December 14, 2026: Updated body design
+<!-- fabricate:entry 6290 -->
+
+I realised I missed out one of the sensors I wanted to add to the robot - the microphone (INMP441 module)
+So I went back the the design of the body and added a slot for the INMP441 module on either side of the robot
+I chose to add 2 microphones either side in order to provide some sort of spatial stereo audio
+![](https://fabricate.hackclub-assets.com/881099018e91c21898a3f0953c9252dbe8950b6ab0cf2bf6eb5b09d083165024/image-png/INMP441%20slot.png)
+
+**Total time spent: 24m**
+
+# December 15, 2026: Updated body design
+<!-- fabricate:entry 6429 -->
+
+I decided to add an additional sensor to the quadruped - AHT20+BMP280 for environmental data - temperature, barometric and humidity
+I was going to add an ESP32-CAM but it's a hassle, especially when designing a way to mount it, it's also quite costly
+This gives a bit more data for the quadruped and it's a good thing because it's designed around search and rescue so the more data collected, the better I think
+So I added a the required slot for the environmental sensor on the design of the body
+This just require me to draw another rectangle and extrude it (remove extrude)
+![](https://fabricate.hackclub-assets.com/b35bc978bbdfefd9f6c7aedffdfd1ac6c46fc67af57f34d867a48e9e4d31969a/image-png/AHT20%2BBMP280%20slot%20added.png)
+
+**Total time spent: 18m**
+
+# December 16, 2026: Finished schematic diagram
+<!-- fabricate:entry 6550 -->
+
+I finished wiring up everything that's needed in the schematic diagram
+I wired up all the sensors and updated the ESP32 wiring because additional connections are required with the ESP32 and the sensors
+I also added a voltage divider so the battery voltage can be monitored by the ESP32
+I had to consider how many male and female pin headers there are going to be because it determines how many jumper wires I'm going to need to buy 
+This took me a while to get my head around because I had to think about that at the same time as I'm adding things to the schematic diagram
+Assigning footproints for the capacitors and resistors was a guessing game because I'm going to buy them from AliExpress and they don't really provide dimensions for the capacitors and resistors so I did a bit of research and used common most likely to be dimensions
+![](https://fabricate.hackclub-assets.com/910e47296601de42e229b8f0b7bc2f174d04373768e90628d789fabc30933c8d/image-png/sensors%20wiring.png)SENSORS WIRING
+![](https://fabricate.hackclub-assets.com/51b1a0338afe528cd9b0247c122e1167b48987a67a216004b43c054b60a87849/image-png/voltage%20divider.png)VOLTAGE DIVIDER
+![](https://fabricate.hackclub-assets.com/df84441ad32d68af182d99bdfefb8e19e68a1e1e546b201daed3a82bcf7ec0ce/image-png/updated%20ESP32%20wiring.png)UPDATED ESP32 WIRING
+After finishing, I did an ERC and there was nothing major wrong
+![](https://fabricate.hackclub-assets.com/9969f2fc9dbce9da6d7bac0b885784d6e6688f923714f5f7beb47f00669041d0/image-png/image.png)
+The error I'm getting here is only because of the way I designed the XT60PB-M symbol - I used passive pins and didn't specify if it's input or output
+This doesn't affect anything so it's safe to ignore
+
+**Total time spent: 4h**
+
+# December 17, 2026: Routed the PCB
+<!-- fabricate:entry 6686 -->
+
+I finished designing the PCB and routed everything together
+This process took me a while because I had to consider the size of the PCB and how everything is going to be laid out
+Making sure that the pins are oriented in a way that would save some space was something that took me some time to get right
+Seeing the fully routed PCB and getting no major errors on the DRC was a good thing to see and such a huge relief
+![](https://fabricate.hackclub-assets.com/001e4210879557429e62b4dbcc253aa5445ff6b38fb74daa50df1b18d1b76437/image-png/routed%20PCB.png)ROUTED PCB
+![](https://fabricate.hackclub-assets.com/dda7bbe00ce9558c21239ef65b7874ac430598caaef928df9b4ff28808601df5/image-png/3D%20view.png)3D VIEW
+
+The PCB is 150mmx75mm
+The holes are spaced horizontally by 142mm and vertically by 67mm
+
+**Total time spent: 5h**
+
+# December 18, 2026: Recreated PCB in EasyEDA
+<!-- fabricate:entry 6814 -->
+
+I created a gerber file for my PCB and when I went to JLCPCB to see the price of the board, I realsied I can get a huge discount if I designed my PCB in EasyEDA
+I spent my time today copying over my KiCad design in EasyEDA
+This didn't take awfully long but still took longer than I wanted it to
+![](https://fabricate.hackclub-assets.com/5c7b91e468f2da81ffb7120de56507c636bd9ad80eb5d4171f5c1c1b0fdb7397/image-png/power%20%2B%20servo%20wiring.png)POWER SECTION + SERVO WIRING
+![](https://fabricate.hackclub-assets.com/c49a1017fe80000e7baadc43c5f26c86b37044a82058d5a44ce71688a0535ea5/image-png/sensors%20wiring.png)SENSORS WIRING
+![](https://fabricate.hackclub-assets.com/13d665fee0d6324cf8080a307247b28b9dfbf5bcf514e1640629754b5b7a23b3/image-png/Voltage%20divider.png)VOLTAGE DIVDER
+![](https://fabricate.hackclub-assets.com/c94665ab334fff3b0172278be58a92e8b2d273bdefe65891bfef5d58ecbf077d/image-png/ESP32%20%2B%20PCA9685.png)EXP32 + PCA9685
+All of the symbols used here already have premade footprints because EasyEDA has pretty much everything which saved time because I don't have to create custom footprints for the ESP32, PCA9685, XT60PB-M connector and the MP1584EN buck converter
+The only exception is for the PCA9685 as only the bare chips are there, similar to KiCad
+So instead of creating a custom symbol and footprint for the PCA9685 like I did with KiCad, I only used pin headers to simplify the process because it's pretty much the same thing for the one in KiCad as the PCA9685 footprint I made in KiCad places pin headers at specified spots
+
+**Total time spent: 3h 6m**
