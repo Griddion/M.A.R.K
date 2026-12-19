@@ -9,7 +9,7 @@ total_time: "67h 36m"
 # December 3, 2026: Designed the first version of the leg
 <!-- fabricate:entry 4535 -->
 
-This is where I got started with the project in early november
+This is where I got started with the project in mid november
 I used onshape to design the first version of the leg based on research and some ideas I looked at and think woud work wekk
 It took me a while to land on the design but when I did, I got started by designing the servo motor using reference online which wasn't very straightforward but I got there in the end
 
