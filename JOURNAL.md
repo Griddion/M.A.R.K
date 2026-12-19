@@ -3,7 +3,7 @@ title: "M.A.R.K(Miniature Autonomous Rescue K-9)"
 github: "https://github.com/Griddion/M.A.R.K"
 description: "A small custom built quadruped robot designed for search and rescue but with a regular consumer budget in mind, aimed at somewhat replicating real-world industrial search and rescue robots\nIt will be designed in CAD - Onshape, 3D printed and will have a custom PCB for the electronics"
 created_at: "2026-12-03"
-total_time: "68h"
+total_time: "67h 24m"
 ---
 
 # December 3, 2026: Designed the first version of the leg
@@ -245,6 +245,9 @@ Assigning footproints for the capacitors and resistors was a guessing game becau
 ![](https://fabricate.hackclub-assets.com/910e47296601de42e229b8f0b7bc2f174d04373768e90628d789fabc30933c8d/image-png/sensors%20wiring.png)SENSORS WIRING
 ![](https://fabricate.hackclub-assets.com/51b1a0338afe528cd9b0247c122e1167b48987a67a216004b43c054b60a87849/image-png/voltage%20divider.png)VOLTAGE DIVIDER
 ![](https://fabricate.hackclub-assets.com/df84441ad32d68af182d99bdfefb8e19e68a1e1e546b201daed3a82bcf7ec0ce/image-png/updated%20ESP32%20wiring.png)UPDATED ESP32 WIRING
+The reason why there are 2 TCA9548 symbols with diferent footprints is because I'm planning using 4 VL530X sensors and they all share the same I2C address, so the I'm going to use the TCA9548 I2C multiplexer module to assign different addressess to the VL53L0X sensors
+Since there are 3 sensors at the front of the robot and one at the back, I'm placing the 6-pin pin header for the front 3 and one 2-pin header for the back one
+Since the TCA9548 still needs to communicate to the ESP32 and also recieve power, I'm using a 4-pin pin header for that
 After finishing, I did an ERC and there was nothing major wrong
 ![](https://fabricate.hackclub-assets.com/9969f2fc9dbce9da6d7bac0b885784d6e6688f923714f5f7beb47f00669041d0/image-png/image.png)
 The error I'm getting here is only because of the way I designed the XT60PB-M symbol - I used passive pins and didn't specify if it's input or output
@@ -258,27 +261,48 @@ This doesn't affect anything so it's safe to ignore
 I finished designing the PCB and routed everything together
 This process took me a while because I had to consider the size of the PCB and how everything is going to be laid out
 Making sure that the pins are oriented in a way that would save some space was something that took me some time to get right
-Seeing the fully routed PCB and getting no major errors on the DRC was a good thing to see and such a huge relief
-![](https://fabricate.hackclub-assets.com/001e4210879557429e62b4dbcc253aa5445ff6b38fb74daa50df1b18d1b76437/image-png/routed%20PCB.png)ROUTED PCB
-![](https://fabricate.hackclub-assets.com/dda7bbe00ce9558c21239ef65b7874ac430598caaef928df9b4ff28808601df5/image-png/3D%20view.png)3D VIEW
+After I finished designing the PCB, I ran the DRC and this was very usefult because there were some times where I misclicked and didn't finish routing a track and the DRC pointed out exactly where I went wrong which was a huge help
+After everything was completed, I exported the PCB as 3D model so I can import it in Onshape and see how it's going to look in the robot
+![](https://fabricate.hackclub-assets.com/ed7d9267063e06d2d7d62422e2a7d35748f7472e6d679d31a8ff5c50bc8c4b73/image-png/routed%20PCB.png)ROUTED PCB
+![](https://fabricate.hackclub-assets.com/c4d45c5a17eebe0e9d698ebe46512d7e1eb026a1e136ff6c07c612a95c5f1eb7/image-png/3D%20view.png)3D VIEW
 
 The PCB is 150mmx75mm
 The holes are spaced horizontally by 142mm and vertically by 67mm
 
 **Total time spent: 5h**
 
-# December 18, 2026: Recreated PCB in EasyEDA
-<!-- fabricate:entry 6814 -->
+# December 19, 2026: Imported PCB model into Onshape
+<!-- fabricate:entry 6963 -->
 
-I created a gerber file for my PCB and when I went to JLCPCB to see the price of the board, I realsied I can get a huge discount if I designed my PCB in EasyEDA
-I spent my time today copying over my KiCad design in EasyEDA
-This didn't take awfully long but still took longer than I wanted it to
-![](https://fabricate.hackclub-assets.com/5c7b91e468f2da81ffb7120de56507c636bd9ad80eb5d4171f5c1c1b0fdb7397/image-png/power%20%2B%20servo%20wiring.png)POWER SECTION + SERVO WIRING
-![](https://fabricate.hackclub-assets.com/c49a1017fe80000e7baadc43c5f26c86b37044a82058d5a44ce71688a0535ea5/image-png/sensors%20wiring.png)SENSORS WIRING
-![](https://fabricate.hackclub-assets.com/13d665fee0d6324cf8080a307247b28b9dfbf5bcf514e1640629754b5b7a23b3/image-png/Voltage%20divider.png)VOLTAGE DIVDER
-![](https://fabricate.hackclub-assets.com/c94665ab334fff3b0172278be58a92e8b2d273bdefe65891bfef5d58ecbf077d/image-png/ESP32%20%2B%20PCA9685.png)EXP32 + PCA9685
-All of the symbols used here already have premade footprints because EasyEDA has pretty much everything which saved time because I don't have to create custom footprints for the ESP32, PCA9685, XT60PB-M connector and the MP1584EN buck converter
-The only exception is for the PCA9685 as only the bare chips are there, similar to KiCad
-So instead of creating a custom symbol and footprint for the PCA9685 like I did with KiCad, I only used pin headers to simplify the process because it's pretty much the same thing for the one in KiCad as the PCA9685 footprint I made in KiCad places pin headers at specified spots
+I imported the 3D model of the PCB into Onshape so I can see how it's going to fit in the robot and if everything was designed correctly
+After importing the PCB into Onshape, before I imported it into the assembly, I changed the PCB mounting holes spacing because I originally had them spaced 160mm horizontally and 75mm vertically because those were the dimensions I thought I would get 
+I then changed it to match the hole spacing on the PCB
+![](https://fabricate.hackclub-assets.com/dfe7805f6e906c0d0e3e5620c93ac7aab67c01cd57406784747c9ab5cff275a8/image-png/updated%20mounting%20hole%20dimension.png)
+Since the PCB model has every component as a separate model, I only imported the bare PCB board into the assembly because that's all I really need anyways
+I hid the cover plates, carry handle and battery holder so I can fasten it into the robot's assembly
+![](https://fabricate.hackclub-assets.com/a623ab6641895fba7d86e5443ddacd26ef63eeead0396cec2958685b7bc22e51/image-png/PCB%20mounted.png)
+The PCB aligns perfectly which means everything is correct
 
-**Total time spent: 3h 6m**
+**Total time spent: 12m**
+
+# December 19, 2026 (entry 2): Updated PCB
+<!-- fabricate:entry 6977 -->
+
+I decided to see if I could make the PCB smaller with efficient track routes because I think there are ways to make it better
+There were more vias and bottom routing than I really wanted so that was one of the main things I changed, I also reoriented a few of the pin headers so that the pins are in a position that makes routing 
+more efficient
+Most things were already in their right spots anyway so there wasn't too much that needed changing
+Since there were quite a few pins that were closer to each other than the ESP32, I routed them to each other instead of having to do extremely long awkward routes to get to where it needs to be
+This reduced some track lengths and makes the PCB look nicer
+The major pin header that I reoriented was the one for the MPU6050 IMU sensor
+I made the pins sit vertically rather than horizontally because it's shorter than it is wide and since there was quite a lot of vertical spaec to spare in the position it's in, I was able to save a bit more horizontal space and reduce the width of the PCB by 10mm
+I also added all text and markings onto the front silkscreen of the PCB to define the pins which is going to be very useful during physical assembly
+![](https://fabricate.hackclub-assets.com/4ef8a4afc7441eeb7e316ce22622e04977efef017b58eb830aaba07b3d225b7c/image-png/routed%20PCB%20v2.png)UPDATED PCB ROUTING
+![](https://fabricate.hackclub-assets.com/f6594b8dd43200455aa314e922ddea1210be2943bef5f0ec6ca6c204bf5420cf/image-png/updated%203D%20view.png)UPDATED 3D VIEW
+I aslo changed the naming conventions used in the schematic diagram for the VL53L0X's SCL and SDA connections to the TCA9548
+I changed it from SDA-MXn and SCL-MXn to a simple SDn and SCn because it also matches how it is on the TCA9548 board as well, making wiring a little bit easier
+![](https://fabricate.hackclub-assets.com/a020674d8ceece65fc79f8409c7b0a5b865b8042f27bb1adcb82803311607262/image-png/updated%20sensors%20wiring.png)UPDATED SENSORS WIRING
+
+I created the gerber files for the PCB as well
+
+**Total time spent: 2h 18m**
