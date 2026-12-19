@@ -3,7 +3,7 @@ title: "M.A.R.K(Miniature Autonomous Rescue K-9)"
 github: "https://github.com/Griddion/M.A.R.K"
 description: "A small custom built quadruped robot designed for search and rescue but with a regular consumer budget in mind, aimed at somewhat replicating real-world industrial search and rescue robots\nIt will be designed in CAD - Onshape, 3D printed and will have a custom PCB for the electronics"
 created_at: "2026-12-03"
-total_time: "67h 24m"
+total_time: "67h 36m"
 ---
 
 # December 3, 2026: Designed the first version of the leg
@@ -275,6 +275,7 @@ The holes are spaced horizontally by 142mm and vertically by 67mm
 <!-- fabricate:entry 6963 -->
 
 I imported the 3D model of the PCB into Onshape so I can see how it's going to fit in the robot and if everything was designed correctly
+![](https://fabricate.hackclub-assets.com/7f838d51ea02c9738349456be9d34e7333f5dd520c58ac7d2b74253248bd0d37/image-png/onshape%20import.png)
 After importing the PCB into Onshape, before I imported it into the assembly, I changed the PCB mounting holes spacing because I originally had them spaced 160mm horizontally and 75mm vertically because those were the dimensions I thought I would get 
 I then changed it to match the hole spacing on the PCB
 ![](https://fabricate.hackclub-assets.com/dfe7805f6e906c0d0e3e5620c93ac7aab67c01cd57406784747c9ab5cff275a8/image-png/updated%20mounting%20hole%20dimension.png)
@@ -303,6 +304,12 @@ I aslo changed the naming conventions used in the schematic diagram for the VL53
 I changed it from SDA-MXn and SCL-MXn to a simple SDn and SCn because it also matches how it is on the TCA9548 board as well, making wiring a little bit easier
 ![](https://fabricate.hackclub-assets.com/a020674d8ceece65fc79f8409c7b0a5b865b8042f27bb1adcb82803311607262/image-png/updated%20sensors%20wiring.png)UPDATED SENSORS WIRING
 
+I re-imported the new version into onshape, changed the mounting hole dimensions on the body and mounted it in the assembly
+![](https://fabricate.hackclub-assets.com/eea6ef4c76006a698cf9d8421c608c8d8e7635d4b41ff00682ba9f94cfdcf741/image-png/onshape%20import%20v2.png)
+![](https://fabricate.hackclub-assets.com/3b3cc5d99a240c2131fa25c8e8e6ce91d5e64af85947632e4e322ebbc32b5a04/image-png/updated%20mounting%20hole%20dimension%20-%20v2.png)
+![](https://fabricate.hackclub-assets.com/68199bbc9eb456d54e890d07d781ff808d580b65613ecee6c811d6c936a7f0b8/image-png/PCB%20v2%20mounted.png)
+
+
 I created the gerber files for the PCB as well
 
-**Total time spent: 2h 18m**
+**Total time spent: 2h 30m**
