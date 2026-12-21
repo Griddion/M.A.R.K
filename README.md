@@ -31,11 +31,11 @@ The design is quite simple yet complex as it's very involved and requires carefu
 The design of the leg went through 2 iterations and I prefer the second version because it looks much better than the first one and also a bit more mechanically stable
 
 The first design:
-<img width="479" height="650" alt="isometric view" src="https://github.com/user-attachments/assets/198d8ad5-a2a9-4798-bdfb-fe6072e6471b" />
+<img width="958" height="1300" alt="isometric view" src="https://github.com/user-attachments/assets/198d8ad5-a2a9-4798-bdfb-fe6072e6471b" />
 It uses the most basic form of the parallelogtam linkage and doen't look the best
 
 The second version:
-<img width="578" height="703" alt="isometric view" src="https://github.com/user-attachments/assets/00bd24a1-c6a3-4a63-85d9-36beba478ec8" />
+<img width="1156" height="1406" alt="isometric view" src="https://github.com/user-attachments/assets/00bd24a1-c6a3-4a63-85d9-36beba478ec8" />
 It's more involved in the design due to the curves an all that but it was worth the time it took to design ecause it looks awesome on my opinion
 
 It actually involved me making a cardboad brototype so I can better understand how the design works:
@@ -73,7 +73,3 @@ The routed PCB and 3D view:
 <img width="907" height="508" alt="updated 3D view" src="https://github.com/user-attachments/assets/a6cf5bd0-8f27-496a-9222-8b34d7ae0f99" />
 
 ## BOM
-
-
-
-
