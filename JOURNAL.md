@@ -3,7 +3,7 @@ title: "M.A.R.K(Miniature Autonomous Rescue K-9)"
 github: "https://github.com/Griddion/M.A.R.K"
 description: "A small custom built quadruped robot designed for search and rescue but with a regular consumer budget in mind, aimed at somewhat replicating real-world industrial search and rescue robots\nIt will be designed in CAD - Onshape, 3D printed and will have a custom PCB for the electronics"
 created_at: "2026-12-03"
-total_time: "68h 36m"
+total_time: "68h 42m"
 ---
 
 # December 3, 2026: Designed the first version of the leg
@@ -341,4 +341,23 @@ In the top side view of the tibia, there is a little groove about 2mm deep
 This is so the screw can be seated a little lower into the tibia so the screw length stays short
 I also made the surface of the touching parts about 0.5mm higher so that the bearing doesn't touch the part as well and lock up
 
+FINAL ASSEMBLY:
+![](https://fabricate.hackclub-assets.com/1311e746fc916bcf7030ef51fe543cfd86c9c74090938f3fadd3375a6bffe485/image-png/final%20assembly%20-%20open%20top%20with%20PCB.png)W/O COVER + W/ PCB
+![](https://fabricate.hackclub-assets.com/1b52f374cd4f7f05cdb76da68f177fb11d8970e946429d3dfcc2793f0c6731f3/image-png/final%20assembly.png)
+W/ COVER + HANDLE
+
 **Total time spent: 36m**
+
+# December 21, 2026 (entry 2): Updated footprint pad sizes
+<!-- fabricate:entry 7262 -->
+
+I was doing a sanity check on the PCB design when I realised that the pad sizes I had in my custom footprints were different to the default/normalised ones
+I had mine set to 2mm and it's usually 1.7 mm so I changed all the pads that had 2mm sizes
+This was very easy to do thanks to KiCad because there was an option that allowed me to copy the properties of one pad to every other pad of the same type
+So I just had to change one pad, right click on it and select 'push pad properties to other pads'
+This saved me having to change each and every one of the pads which could have taken a while on footprints like the ESP32 which has 38
+![](https://fabricate.hackclub-assets.com/0bbb4b78005e6b80ebb2a172c689cf345e5e094ad25cbdec89b6457479e75232/image-png/ESP32.png)
+![](https://fabricate.hackclub-assets.com/932808b21f1c26d29ea1ae2f406daa93f9370cacfd16975b225f62994af9b76d/image-png/MP1584EN.png)
+![](https://fabricate.hackclub-assets.com/c8cfb81ed81d54b292a337dd99625fc1ed76da710425d5345b5fd08eb026167f/image-png/PCA9685.png)
+
+**Total time spent: 6m**
