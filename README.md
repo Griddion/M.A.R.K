@@ -53,6 +53,11 @@ This is the full assembly of the robot in CAD:
 The same assembly but without the cover plates or handle and shows the PCB mounted on it:
 <img width="1007" height="727" alt="final assembly - open top with PCB" src="https://github.com/user-attachments/assets/289a8088-d154-48d3-a757-e33ae77747d6" />
 
+Link to Onshape:
+Leg design v1: https://cad.onshape.com/documents/7825eb21a8a0a5fd88e10e57/w/fb48005fedc6c256cbf3021e/e/812d5141c4e7e3c9c0ea12aa
+Leg design v2: https://cad.onshape.com/documents/7d3e2932bf1dfa082b882d88/w/7f1301a09b71244b5e88a656/e/9d50fbde54bc16be06e57b56
+Fully assembled design: https://cad.onshape.com/documents/50ea45c7714516b47f923bd3/w/b9c340407827d46af0240a50/e/8be57e89af6171996d13cb52
+
 ## PCB
 I decided to use a PCB for this project because it greatly simplifies the electronics and actuall uses less bulky parts 
 I designed it in KiCad because KiCad is probably one of the best PCB designing softwares out there in my opinion
