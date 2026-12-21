@@ -3,7 +3,7 @@ title: "M.A.R.K(Miniature Autonomous Rescue K-9)"
 github: "https://github.com/Griddion/M.A.R.K"
 description: "A small custom built quadruped robot designed for search and rescue but with a regular consumer budget in mind, aimed at somewhat replicating real-world industrial search and rescue robots\nIt will be designed in CAD - Onshape, 3D printed and will have a custom PCB for the electronics"
 created_at: "2026-12-03"
-total_time: "67h 36m"
+total_time: "68h 36m"
 ---
 
 # December 3, 2026: Designed the first version of the leg
@@ -36,6 +36,7 @@ I feel like this should provide enough torque for the robot
 The blue piece is a servo horn attachment I desinged which just extends the length from 24mm to 32mm to increase the length of the parallelogram's short side
 The parallelogram in question is the mechanism behind the design as a parallelogram will be formed from  the linkages
 To see this visually, I did a basic drawing of what the linkage looks like
+![](https://fabricate.hackclub-assets.com/cfa8385e457d4777314ea9ab754605e48f17ef15b911c1f17d5be0ffa1c85f9f/image-jpeg/parallelogram%20linkage%20sketch.jpg)
 
 ![](https://fabricate.hackclub-assets.com/a33e2d9a58dd5ab872a306e1dc0fcd2fb2d0a3d4623570619195038d31941a32/image-png/thigh.png)THIGH
 ![](https://fabricate.hackclub-assets.com/187229738d3c0cab26cd7f8767e93ff75e85d37e3e1134b2878890f62d05f9b4/image-png/calf.png)CALF
@@ -313,3 +314,31 @@ I re-imported the new version into onshape, changed the mounting hole dimensions
 I created the gerber files for the PCB as well
 
 **Total time spent: 2h 30m**
+
+# December 19, 2026 (entry 3): Updated body design
+<!-- fabricate:entry 6993 -->
+
+I updated the body design by adding additional slots for where the pieces join together
+I think this should make the body more sturdier and attach together better and easier as the slots would line up the pieces together
+It should also reduce flex at the bottom of it
+![](https://fabricate.hackclub-assets.com/b249187235c176ca837d769003cbd864503ffcc4975ae9c6b28b354ffe9d7e3e/image-png/updated%20body%20design.png)UPDATED BODY DESIGN
+
+**Total time spent: 24m**
+
+# December 21, 2026: Updated the leg design
+<!-- fabricate:entry 7247 -->
+
+I spent a little bit of time updating the pivot point at the 'knee' of the leg - the pivot point at the femur and tibia
+I redesigned the way the bearings are positionned at the pivot
+Instead of having it placed on the tibia, I placed them both back to back on the femur instead with a 1mm standoff spacing between them so they don't physically touch and lock up
+This means I can shorten the screw length required becasue I can use a heat set insert on the other side of the tibia instead of using a nut
+This means that the femur rotates around the axle made by t
+he screw connecting the two parts of the tibia together which makes no difference to the functioncality of the pivot
+![](https://fabricate.hackclub-assets.com/e8ac46044fedcd5bb8ca1dad8cefc80572ee27240bd9cd76ebca807d55a5ae4f/image-png/updated%20pivot%20-%20assembly.png)
+![](https://fabricate.hackclub-assets.com/c2eca8f214c13b4a6f201a1be571f26e7b4b4db987c215ed378ce890092aa42b/image-png/updated%20pivot%20-%20femur.png)
+![](https://fabricate.hackclub-assets.com/da8a04ce744f01d90d714a8a90b5fa922e78f73131bdad78d5cc8ae9aba6e72e/image-png/updated%20pivot%20-%20tibia.png)
+In the top side view of the tibia, there is a little groove about 2mm deep
+This is so the screw can be seated a little lower into the tibia so the screw length stays short
+I also made the surface of the touching parts about 0.5mm higher so that the bearing doesn't touch the part as well and lock up
+
+**Total time spent: 36m**
