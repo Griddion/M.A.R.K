@@ -32,12 +32,10 @@ The design of the leg went through 2 iterations and I prefer the second version 
 
 The first design:
 <img width="958" height="1300" alt="isometric view" src="https://github.com/user-attachments/assets/198d8ad5-a2a9-4798-bdfb-fe6072e6471b" />
-
 It uses the most basic form of the parallelogtam linkage and doen't look the best
 
 The second version:
 <img width="1156" height="1406" alt="isometric view" src="https://github.com/user-attachments/assets/00bd24a1-c6a3-4a63-85d9-36beba478ec8" />
-
 It's more involved in the design due to the curves an all that but it was worth the time it took to design ecause it looks awesome on my opinion
 
 It actually involved me making a cardboad brototype so I can better understand how the design works:
