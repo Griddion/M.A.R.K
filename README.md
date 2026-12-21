@@ -67,6 +67,10 @@ Designing custom symbols and footprints is actually very easy and was quite fun 
 
 This is the schematic diagram for the PCB:
 <img width="1226" height="464" alt="power section" src="https://github.com/user-attachments/assets/fbd31375-60e8-43bf-8b04-66c7ee1207c7" />
+Above is the power section
+M.A.R.K. will be powered using a 2200mAh 3s lipo battery
+Since every component uses less than this, buck converters will be used to step down the voltage
+A 300W 20A buck will be used to step it down to 6.8V for the servos and an MP1584EN will step it down to 5V for the ESP32 and other 5V components
 <img width="902" height="835" alt="updated sensors wiring" src="https://github.com/user-attachments/assets/d4744dcb-8ca6-4c8d-8dc2-a792c3b910a5" />
 <img width="546" height="552" alt="updated ESP32 wiring" src="https://github.com/user-attachments/assets/fb5e5dbe-7532-4aea-a125-9c3fa98137fb" />
 <img width="1101" height="575" alt="servo wiring" src="https://github.com/user-attachments/assets/23710837-68c1-4866-a4d5-47eeba6121ae" />
