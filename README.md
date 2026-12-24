@@ -15,6 +15,7 @@ I want to use robots to help people, hence the S.A.R. addition
 - HLK-LD2450 human presence radar sensor
 - AMG8833 thermal sensor
 - INMP441 microphone for listening
+
 These sensors give the robot the ability to search for humans
 
 ## Other sensors
