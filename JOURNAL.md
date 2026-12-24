@@ -3,7 +3,7 @@ title: "M.A.R.K(Miniature Autonomous Rescue K-9)"
 github: "https://github.com/Griddion/M.A.R.K"
 description: "A small custom built quadruped robot designed for search and rescue but with a regular consumer budget in mind, aimed at somewhat replicating real-world industrial search and rescue robots\nIt will be designed in CAD - Onshape, 3D printed and will have a custom PCB for the electronics"
 created_at: "2026-12-03"
-total_time: "68h 42m"
+total_time: "69h 6m"
 ---
 
 # December 3, 2026: Designed the first version of the leg
@@ -361,3 +361,13 @@ This saved me having to change each and every one of the pads which could have t
 ![](https://fabricate.hackclub-assets.com/c8cfb81ed81d54b292a337dd99625fc1ed76da710425d5345b5fd08eb026167f/image-png/PCA9685.png)
 
 **Total time spent: 6m**
+
+# December 24, 2026: Updated PCB silkscreen
+<!-- fabricate:entry 7675 -->
+
+I realised some text were missing or just not laid out properly on the front silkscreen of the PCB so I adjusted that and added whatever seemed to be missing on there
+Since there wasn't space to write the corresponding pin names for the 3 VL53L0X pin headers at the front of the robot, I renamed them according to the SCn and SDn pins they connect to, for example, the one that connects to SC2 and SD2, I renamed it to VL53L0X_1 which is the easiest thing to do
+I also adjusted a bit of the track routing 
+![](https://fabricate.hackclub-assets.com/ae943cf036cdb7ae2dde21880af9f0342feae3903d773b99d46f4fec17741fb7/image-png/routed%20PCB%20v3.png)
+
+**Total time spent: 24m**
